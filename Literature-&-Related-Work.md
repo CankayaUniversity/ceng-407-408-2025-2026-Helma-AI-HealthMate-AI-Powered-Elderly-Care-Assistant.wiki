@@ -2,7 +2,7 @@
 
 ## Literature & Related Work
 
-> 📄 **PDF Version:** Click [here](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-Helma-AI-HealthMate-AI-Powered-Elderly-Care-Assistant/blob/main/Document/Literature%20%26%20Related%20Work.pdf) to access the original PDF document.
+> 📄 **PDF Version:** Click [here](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-Helma-AI-HealthMate-AI-Powered-Elderly-Care-Assistant/blob/main/Documents/Literature%20%26%20Related%20Work.pdf) to access the original PDF document.
 
 ---
 
