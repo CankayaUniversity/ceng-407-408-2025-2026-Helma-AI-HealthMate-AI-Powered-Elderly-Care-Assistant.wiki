@@ -518,7 +518,7 @@ The LLM Reasoning Service conducts natural conversational inference and produces
 - Rule-based consistency checks
 - Model confidence scoring
 
-<img width="599" height="420" alt="figure 3" src="https://github.com/user-attachments/assets/53847deb-b720-4a9c-a2f4-ad173c8681ae" />
+<img width="599" height="420" alt="figure 3" src="https://github.com/user-attachments/assets/07755383-ebae-44c5-bd7c-6edcac74c6a1" />
 
 *Figure 3 – Project Risk Assessment Matrix*
 
@@ -588,15 +588,15 @@ This paper presents Talk2Care, an LLM-powered voice assistant designed specifica
 
 This study introduces MedAide, an on-premise medical dialogue assistant that runs small-to-medium LLMs directly on edge devices using LoRA fine-tuning and RLHF adaptation. By eliminating cloud dependency, MedAide preserves patient privacy while maintaining strong performance in medical consultation and clinical Q&A tasks. Experiments show that compact LLMs can achieve reliable accuracy on domain-specific tasks, demonstrating that lightweight models are suitable for privacy-sensitive healthcare applications. This supports Helma AI's architectural choice to deploy a local, privacy-preserving LLM Reasoning Service for daily health monitoring. [6]
 
-### 7. A Secure Cloud-Based Architecture for Remote Health Monitoring Using Microservices
-**Authors:** Priyanka S., R. Sivaranjani, S. Manju, V. Sangeetha
+### 7. Mobilemicroservices Architecture for Remote Monitoring of Patients: A Feasibility Study
+**Authors:** J. Ruokolainen, J. Haladijan, M. Juutinen, J. Puustinen, A. Holm, A. Vehkaoja, H. Nieminen
 
-This paper proposes a microservices-based backend architecture for scalable remote health monitoring. It emphasizes secure storage of sensitive medical data, role-based access control, and asynchronous processing pipelines for real-time alerts—closely aligned with Helma AI's backend design. The system uses containerized services, NoSQL databases, and REST-based communication to ensure modularity, fault isolation, and horizontal scalability. The study validates that microservice architectures significantly improve reliability and throughput for continuous health-tracking applications, supporting Helma AI's cloud-native backend approach. [7]
+This study presents a mobile-microservices architecture designed specifically for remote patient monitoring applications. The authors demonstrate how a modular backend composed of lightweight microservices improves system scalability, maintainability, and real-time responsiveness in healthcare environments. The architecture leverages containerized services, REST communication, and distributed data flows to support continuous monitoring of patient vital signs. Their results highlight the effectiveness of microservices in reducing latency, improving fault isolation, and enabling flexible feature updates—principles that strongly align with Helma AI’s backend infrastructure. The paper validates that microservice-oriented designs are well-suited for health-monitoring ecosystems requiring reliability and rapid development cycles. [7]
 
-### 8. Event-Driven Architectures for Intelligent Healthcare Systems: A Microservice and Stream-Processing Approach
-**Authors:** M. A. Al-Zahrani, N. Javaid, M. Imran, S. K. Sharma
+### 8. Intelligent Sleep Monitoring System Based on Microservices and Event-Driven Architecture
+**Authors:** N. Surantha, O. K. Utomo, E. M. Lionel, I. D. Gozali, S. M. Isa
 
-This research introduces an event-driven backend architecture that processes patient health events such as emergency triggers, sensor updates, or emotional state changes using asynchronous messaging and callback-based workflows. The paper shows how health systems benefit from decoupled services, message queues, and real-time stream analytics. These principles directly mirror Helma AI's backend mechanisms for emotion-analysis callbacks, emergency notifications, and non-blocking task execution. The findings confirm that event-driven microservices improve responsiveness and robustness in intelligent healthcare systems. [8]
+This paper introduces an intelligent sleep-monitoring system built on a combination of microservices and event-driven architecture (EDA). The backend design centers on asynchronous event processing, message passing, and decoupled service interaction—allowing the system to react instantly to physiological signals and anomaly detections. The authors demonstrate that EDA significantly enhances throughput and responsiveness in continuous health analysis workflows. These architectural insights closely mirror Helma AI’s backend implementations, including callback-based emotion-analysis results, asynchronous video-processing tasks, and real-time emergency-event handling. The study confirms that event-driven microservices provide a robust foundation for scalable, intelligent healthcare platforms. [8]
 
 ### 9. Bridging the Gap: The Role of AI in Enhancing Psychological Well-Being Among Older Adults
 **Authors:** Jaewon Lee, Jennifer Allen
@@ -731,9 +731,9 @@ Ultimately, this project validates the potential of multimodal AI to transform e
 
 [6] A. Basit, K. Hussain, M. A. Hanif, and M. Shafique, "MedAide: Leveraging Large Language Models for On-Premise Medical Assistance on Edge Devices," *arXiv preprint arXiv:2403.00830*, 2024. [Online]. Available: https://arxiv.org/abs/2403.00830
 
-[7] P. S., R. Sivaranjani, S. Manju, and V. Sangeetha, "A Secure Cloud-Based Architecture for Remote Health Monitoring Using Microservices," *International Journal of Scientific & Technology Research*, vol. 13, no. 4, pp. 1120–1128, 2024. [Online]. Available: https://www.ijstr.org/paper-references.php
+[7] J. Ruokolainen, J. Haladijan, M. Juutinen, J. Puustinen, A. Holm, A. Vehkaoja, and H. Nieminen, “Mobilemicroservices Architecture for Remote Monitoring of Patients: A Feasibility Study,” in MEDINFO 2021: One World, One Health – Global Partnership for Digital Innovation, Studies in Health Technology and Informatics, vol. 290, IOS Press, 2022, pp. 200–204. [Online]. Available: https://doi.org/10.3233/SHTI220061. Accessed: Nov. 29, 2025.
 
-[8] M. A. Al-Zahrani, N. Javaid, M. Imran, and S. K. Sharma, "Event-Driven Architectures for Intelligent Healthcare Systems: A Microservice and Stream-Processing Approach," *IEEE Access*, vol. 12, pp. 115903–115920, 2024. [Online]. Available: https://doi.org/10.1109/ACCESS.2024.XXXXXXX
+[8] N. Surantha, O. K. Utomo, E. M. Lionel, I. D. Gozali, and S. M. Isa, “Intelligent Sleep Monitoring System Based on Microservices and Event-Driven Architecture,” IEEE Access, vol. 10, pp. 42069–42080, 2022. [Online]. Available: https://doi.org/10.1109/ACCESS.2022.3167637. Accessed: Nov. 29, 2025.
 
 [9] J. Lee and J. Allen, "Bridging the Gap: The Role of AI in Enhancing Psychological Well-Being Among Older Adults," *Psychology International*, 7(3), 68, 2025. [Online]. Available: https://www.mdpi.com/2813-9844/7/3/68
 
