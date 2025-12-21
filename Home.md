@@ -52,6 +52,8 @@ The system is designed with a modular architecture that supports future expansio
 - [Literature & Related Work](./Literature-&-Related-Work)
 - [Dataset Description & Preprocessing](./Dataset-Description-&-Preprocessing)
 - [Methodology](./Methodology)
+- [CENG 407 Final Report](./CENG-407-Final-Report)
+- [CENG 407 Presentation](./CENG-407-Presentation)
 
 
 ---
