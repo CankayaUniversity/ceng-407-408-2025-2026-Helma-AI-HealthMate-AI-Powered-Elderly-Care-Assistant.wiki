@@ -43,7 +43,7 @@ The system is designed with a modular architecture that supports future expansio
 
 ## Advisor
 
-- **Dr. Instr. Serdar ARSLAN**
+- **Asst. Prof. Dr. Serdar ARSLAN**
 
 ---
 
