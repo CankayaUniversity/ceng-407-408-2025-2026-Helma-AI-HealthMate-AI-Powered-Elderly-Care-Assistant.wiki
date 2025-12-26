@@ -2,7 +2,7 @@
 
 ## Methodology
 
-> 📄 **PDF Version:** Click [here](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-Helma-AI-HealthMate-AI-Powered-Elderly-Care-Assistant/blob/main/Documents/Methodology.pdf) to access the original PDF document.
+> 📄 **PDF Version:** Click [here](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-Helma-AI-HealthMate-AI-Powered-Elderly-Care-Assistant/blob/main/Document/Methodology.pdf) to access the original PDF document.
 
 ---
 
@@ -40,11 +40,11 @@
 - [3. Multimodal Fusion Strategy](#3-multimodal-fusion-strategy)
 - [4. LLM Adaptation and QLoRA](#4-llm-adaptation-and-qlora)
   - [4.1 Role of the LLM Reasoning Service and Input Signals](#41-role-of-the-llm-reasoning-service-and-input-signals)
-  - [4.2 Dialogue Design and Behavioral Constraints (System Prompt)](#42-dialogue-design-and-behavioral-constraints-system-prompt)
+  - [4.2 Dialogue Design and Behavioral Constraints](#42-dialogue-design-and-behavioral-constraints)
   - [4.3 Few-Shot Learning for Reporting Style and Domain Adaptation](#43-few-shot-learning-for-reporting-style-and-domain-adaptation)
   - [4.4 Fine-Tuning Strategy with QLoRA and PEFT](#44-fine-tuning-strategy-with-qlora-and-peft)
   - [4.5 Structured JSON Output Schema and Validation](#45-structured-json-output-schema-and-validation)
-  - [4.6 Separation of Reasoning and Evaluation (Deterministic Rule Engine)](#46-separation-of-reasoning-and-evaluation-deterministic-rule-engine)
+  - [4.6 Separation of Reasoning and Evaluation](#46-separation-of-reasoning-and-evaluation)
   - [4.7 Safety Considerations and Hallucination Mitigation](#47-safety-considerations-and-hallucination-mitigation)
   - [4.8 System Implementation](#48-system-implementation)
 - [5. Training Procedure](#5-training-procedure)
@@ -55,7 +55,7 @@
 - [6. Evaluation Metrics](#6-evaluation-metrics)
   - [6.1 Evaluation of Modality-specific Emotion Models](#61-evaluation-of-modality-specific-emotion-models)
   - [6.2 Multimodal Fusion Evaluation](#62-multimodal-fusion-evaluation)
-  - [6.3 Language Model (LLM) Evaluation Metrics](#63-language-model-llm-evaluation-metrics)
+  - [6.3 Language Model Evaluation Metrics](#63-language-model-evaluation-metrics)
   - [6.4 End-to-End System Evaluation](#64-end-to-end-system-evaluation)
 - [References](#references)
 
@@ -63,7 +63,7 @@
 
 ## Abstract
 
-This study presents the technical methodology for Helma AI - HealthMate AI Powered Elderly Care Assistant, a project developed to enhance the quality of life and monitor the emotional well-being of elderly individuals. The system consists of three independent, modality-specific emotion recognition models that extract features from visual, audio, and textual inputs [1], [2]. These multimodal outputs are aggregated using a late fusion strategy and provided as semantically enriched signals to a high-level Large Language Model (LLM) Reasoning Service [1], [2]. Optimized through QLoRA and Parameter-Efficient Fine-Tuning (PEFT), the LLM maintains an empathetic persona while adhering to a deterministic single-question-per-turn dialogue pattern [3]. Upon session completion, the system generates both human-readable summaries and structured JSON reports for backend integration. This approach aims to deliver a safe, reliable, and user-centric technological intervention in the domain of elderly care.
+This study presents the technical methodology for Helma AI - HealthMate AI Powered Elderly Care Assistant, a project developed to enhance the quality of life and monitor the emotional well-being of elderly individuals. The system consists of three independent, modality-specific emotion recognition models that extract features from visual, audio, and textual inputs [1], [2]. These multimodal outputs are aggregated using a late fusion strategy and provided as semantically enriched signals to a high-level Large Language Model Reasoning Service [1], [2]. Optimized through QLoRA and Parameter-Efficient Fine-Tuning, the LLM maintains an empathetic persona while adhering to a deterministic single-question-per-turn dialogue pattern [3]. Upon session completion, the system generates both human-readable summaries and structured JSON reports for backend integration. This approach aims to deliver a safe, reliable, and user-centric technological intervention in the domain of elderly care.
 
 ---
 
@@ -111,7 +111,7 @@ The current late fusion framework enables clear analysis of modality contributio
 
 ## 4. LLM Adaptation and QLoRA
 
-To transform the insights derived from multimodal analysis into a coherent interaction strategy and structured clinical data, a customized Large Language Model (LLM) Reasoning Service serves as the central cognitive engine of the architecture [3].
+To transform the insights derived from multimodal analysis into a coherent interaction strategy and structured clinical data, a customized Large Language Model Reasoning Service serves as the central cognitive engine of the architecture [3].
 
 ### 4.1 Role of the LLM Reasoning Service and Input Signals
 
@@ -124,7 +124,7 @@ The LLM Reasoning Service functions as the high-level cognitive component of the
 
 This design allows the LLM to reason jointly about emotional state, conversational context, and routine adherence, while remaining decoupled from low-level perception modules.
 
-### 4.2 Dialogue Design and Behavioral Constraints (System Prompt)
+### 4.2 Dialogue Design and Behavioral Constraints
 
 A deterministic dialogue policy has been enforced through a carefully designed system prompt. The LLM is constrained to follow a single-question-per-turn interaction pattern, where only one daily routine item is addressed in each conversational step. This constraint has been successfully implemented and validated during system testing.
 
@@ -178,7 +178,7 @@ During development, the model was exposed to both valid and invalid JSON example
 }
 ```
 
-### 4.6 Separation of Reasoning and Evaluation (Deterministic Rule Engine)
+### 4.6 Separation of Reasoning and Evaluation
 
 A strict separation has been implemented between information extraction and goal evaluation. The LLM is responsible only for extracting factual statements from user responses, while a deterministic rule-based engine performs numerical comparisons and threshold-based evaluations.
 
@@ -190,9 +190,9 @@ Multiple safeguards have been integrated to reduce hallucinations and unsafe out
 
 ### 4.8 System Implementation
 
-The LLM Reasoning Service has been implemented as a **FastAPI-based microservice** [4], [5]. It interfaces with a locally hosted language model via the Ollama `/api/chat` endpoint. The system prompt is loaded at initialization from a configuration file, and a warm-up request ensures model readiness.
+The LLM Reasoning Service has been implemented as a FastAPI-based microservice [4], [5]. It interfaces with a locally hosted language model via the Ollama `/api/chat` endpoint. The system prompt is loaded at initialization from a configuration file, and a warm-up request ensures model readiness.
 
-Low-temperature decoding (`temperature = 0.1`) is used to promote deterministic and schema-compliant outputs. After inference, only validated JSON responses are returned to downstream components, while free-form text is suppressed.
+Low-temperature decoding (temperature = 0.1) is used to promote deterministic and schema-compliant outputs. After inference, only validated JSON responses are returned to downstream components, while free-form text is suppressed.
 
 ---
 
@@ -264,7 +264,7 @@ Such comparisons enable assessment of the contribution of each modality and vali
 
 Additionally, system behavior under missing or noisy modality conditions is analyzed to verify graceful degradation and robustness.
 
-### 6.3 Language Model (LLM) Evaluation Metrics
+### 6.3 Language Model Evaluation Metrics
 
 The LLM component has been evaluated using a combination of qualitative and structural metrics rather than traditional language modeling scores. Evaluation criteria include:
 
