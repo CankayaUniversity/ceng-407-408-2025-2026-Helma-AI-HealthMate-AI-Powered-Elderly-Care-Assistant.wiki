@@ -54,7 +54,7 @@ The system is designed with a modular architecture that supports future expansio
 - [Methodology](./Methodology)
 - [CENG 407 Final Report](./CENG-407-Final-Report)
 - [CENG 407 Presentation](./CENG-407-Presentation)
-
+- [Project Timeline](./Project-Timeline)
 
 ---
 
