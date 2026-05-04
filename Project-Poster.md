@@ -2,7 +2,7 @@
 
 ## Project Poster
 
-> 📄 **PDF Version:** Click [here](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-Helma-AI-HealthMate-AI-Powered-Elderly-Care-Assistant/blob/main/Documents/Project-Poster.pdf) to access the original PDF document.
+> 📄 **PDF Version:** Click [here](https://github.com/CankayaUniversity/ceng-407-408-2025-2026-Helma-AI-HealthMate-AI-Powered-Elderly-Care-Assistant/blob/main/Documents/Project%20Poster.pdf) to access the original PDF document.
 
 ---
 
