@@ -57,8 +57,7 @@ The system is designed with a modular architecture that supports future expansio
 - [Project Timeline](./Project-Timeline)
 - [Experiments & Results](./Experiments-&-Results)
 - [Discussion](./Discussion)
-
-
+- [Project Poster](./Project-Poster)
 
 ---
 
