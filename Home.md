@@ -59,6 +59,7 @@ The system is designed with a modular architecture that supports future expansio
 - [Discussion](./Discussion)
 - [Project Poster](./Project-Poster)
 - [Conclusion & Future Work](./Conclusion-&-Future-Work)
+- [CENG 408 Final Report](./CENG-408-Final-Report)
 
 ---
 
