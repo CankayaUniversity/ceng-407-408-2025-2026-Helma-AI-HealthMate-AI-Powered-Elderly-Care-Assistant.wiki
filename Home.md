@@ -59,6 +59,8 @@ By combining mobile accessibility, robust backend services, and advanced AI-driv
 - [Project Poster](./Project-Poster)
 - [Conclusion & Future Work](./Conclusion-&-Future-Work)
 - [CENG 408 Final Report](./CENG-408-Final-Report)
+- [Project Video](./Project-Video)
+- [CENG 408 Final Presentation](./CENG-408-Final-Presentation)
 
 ---
 
