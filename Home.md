@@ -6,26 +6,25 @@ Welcome to the **CENG-407-408-2025-2026 Helma AI – HealthMate Project Wiki**.
 
 ## Project Description
 
-Helma AI (HealthMate) is a comprehensive, AI-enhanced elderly care ecosystem designed to support independent living, improve the quality of daily routines, and provide continuous health awareness for both elderly individuals and their families. The system addresses key challenges faced by aging populations, such as medication adherence, low hydration, inactivity, social isolation, and delayed emergency response.
+Helma AI (HealthMate) is a comprehensive, AI-enhanced elderly care ecosystem designed to support independent living, improve the quality of daily routines, and provide continuous health and emotional awareness for both elderly individuals and their families. The system addresses key challenges faced by aging populations, such as medication adherence, low hydration, inactivity, emotional isolation, and delayed emergency response.
 
-Helma AI integrates multiple technological layers to create a unified and intelligent care assistant:
+Helma AI is built as a layered, cloud-native platform composed of four cooperating layers:
 
-- **Mobile Interaction Layer (Flutter):**  
-  Provides an accessible, elderly-friendly interface with simplified navigation, personalized reminders, and direct communication channels.
+- **Mobile Interaction Layer (Flutter):**
+  Provides an accessible, elderly-friendly interface with simplified navigation, personalized reminders, voice and video check-ins, Health Connect synchronization, in-app video calling, and a three-tap emergency SOS flow.
 
-- **Backend & Data Layer (Spring Boot + MongoDB Atlas):**  
-  Manages all core functionalities including authentication, user management, routine tracking, real-time alerting, family/caregiver access, and data persistence.  
-  The cloud-based structure enables secure, scalable, and continuous service availability.
+- **Backend & Data Layer (Spring Boot + MongoDB Atlas):**
+  Manages all core functionalities including JWT authentication, role-based authorization, user and routine management, family and caregiver/organization connections, real-time alerting, asynchronous AI job orchestration, and data persistence. The cloud-based structure enables secure, scalable, and continuous service availability.
 
-- **AI & Multimodal Understanding Layer:**  
-  Combines LLM-based conversational intelligence with audio/video-driven emotion recognition to support more natural and context-aware interactions.  
-  This includes planned extensions such as sentiment analysis, behavioral trend extraction, and stress/emotion state monitoring.
+- **Multimodal AI Service (Python + PyTorch):**
+  Performs continuous emotional well-being monitoring by combining vision, audio, and text emotion recognition over a unified seven-class taxonomy (Ekman6 + Neutral). Modality-specific adapters are aggregated through a confidence-aware Mixture-of-Experts fusion mechanism, producing semantically enriched emotion signals that gracefully degrade when individual modalities are noisy or unavailable.
 
-- **Family & Caregiver Portal:**  
-  Provides authorized users with summarized reports, emergency notifications, and routine insights using a strict role-based access model.
+- **LLM Reasoning Service (Turkish-Gemma-9b-v0.1):**
+  Conducts natural, low-cognitive-load Turkish daily check-in dialogues, interprets the multimodal signals, and generates both human-readable summaries and machine-readable structured reports for backend integration. The service enforces a single-question-per-turn dialogue policy with built-in schema validation and hallucination mitigation.
 
-By combining mobile accessibility, robust backend services, and advanced AI-driven perception, Helma AI aims to enhance safety, companionship, and daily autonomy for elderly individuals while offering peace of mind to families and caregivers.  
-The system is designed with a modular architecture that supports future expansions including wearable sensor integration, personalized health recommendations, and adaptive behavioral modeling.
+A **Family & Caregiver Portal** sits on top of these layers, providing authorized users with summarized reports, emergency notifications, and routine insights through a strict role-based access model (`ADMIN > CAREGIVER > FAMILY > ELDER`).
+
+By combining mobile accessibility, robust backend services, and advanced AI-driven perception and reasoning, Helma AI enhances safety, companionship, and daily autonomy for elderly individuals while offering peace of mind to families and caregivers. The modular architecture supports future expansions including on-device/edge LLM inference, completion and integration of the elderly-specific dataset, and adaptive behavioral modeling.
 
 ---
 
@@ -71,5 +70,4 @@ The system is designed with a modular architecture that supports future expansio
 
 ## Notes
 
-This Wiki provides structured documentation for all architectural, design, and implementation aspects of the Helma AI project.  
-Additional sections will be populated as the project progresses.
+This Wiki provides structured documentation for all architectural, design, implementation, and evaluation aspects of the Helma AI project across the CENG 407 and CENG 408 phases.
