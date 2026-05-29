@@ -1,4 +1,4 @@
-**[Helma AI — HealthMate](./Home)**
+**[Helma AI - HealthMate](./Home)**
 
 CENG 407–408 Graduation Project
 Çankaya University
